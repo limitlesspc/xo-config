@@ -1,0 +1,14 @@
+{
+  "name": "@limitlesspc/xo-config",
+  "version": "1.0.0",
+  "description": "Configuration for XO",
+  "author": "limitlesspc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/limitlesspc/xo-config.git"
+  },
+  "main": "index.js",
+  "publishConfig": {
+    "access": "public"
+  }
+}
